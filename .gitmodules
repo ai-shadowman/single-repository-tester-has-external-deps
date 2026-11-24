@@ -1,0 +1,3 @@
+[submodule "libs/inventory-grpc"]
+	path = libs/inventory-grpc
+	url = ../external-deps-repo-1.git
